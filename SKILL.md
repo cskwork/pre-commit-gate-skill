@@ -1,6 +1,6 @@
 ---
 name: pre-commit-gate
-description: Ordered gate before every git commit or push of code changes - optional simplify, then verify with evidence, then an independent diff review, looping until clean, then commit and push. Use before committing or pushing code, when asked whether a change is ready to commit or push, or when a harness instruction asks for a cleanup pass right before commit.
+description: "Before code commit or push, including cleanup and readiness reviews. Stage the intended scope, verify real behavior with evidence, then independently review the entire change. Any edit or hook rewrite restarts both checks against the original base before push. Check authorization and confirm the remote branch SHA."
 ---
 
 # pre-commit-gate
